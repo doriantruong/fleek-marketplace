@@ -1,4 +1,4 @@
-# CHÍNH SÁCH HOẠT ĐỘNG VÀ TRUNG TÂM TRỢ GIÚP - FLEEK
+# CHÍNH SÁCH HOẠT ĐỘNG VÀ TRUNG TÂM TRỢ GIÚP
 
 **Đại diện pháp luật:** Trương Tấn Đạt (Dorian Trương)
 
